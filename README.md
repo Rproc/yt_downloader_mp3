@@ -17,20 +17,26 @@ Aplicativo desktop em **Python + PySide6 (Qt 6)** para extrair áudio do YouTube
 
 ---
 
-## Como Executar
+## Pré-requisitos
 
-- Dê duplo clique no atalho **`YouTube MP3.lnk`** na pasta raiz ou em **`run.bat`**.
-- Ou via terminal:
+- **Python 3.10+**
+- **FFmpeg** e **FFprobe** disponíveis no `PATH` do sistema
+
+---
+
+## Instalação e Execução
 
 ```powershell
-cd yt_mp3_downloader
-.\.venv\Scripts\python.exe main.py
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python main.py
 ```
 
-Também é possível passar uma URL diretamente como argumento:
+No Windows, após configurar o `.venv`, você também pode iniciar dando duplo clique em `run.bat` ou passar uma URL diretamente como argumento:
 
 ```powershell
-.\.venv\Scripts\python.exe main.py "https://www.youtube.com/watch?v=fprFSOPLPZw"
+.\.venv\Scripts\python.exe main.py "https://www.youtube.com/watch?v=<VIDEO_ID>"
 ```
 
 ---
