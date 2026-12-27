@@ -244,7 +244,12 @@ class MainWindow(QMainWindow):
         return saved if saved in THEMES else THEME_CLASSIC
 
     def _save_settings(self) -> None:
-        self.settings.setValue("output_dir", self._output_dir_text)
+        raw_out = self._output_dir_text.strip()
+        try:
+            is_default_dir = bool(raw_out) and Path(raw_out).resolve() == self._default_output_dir().resolve()
+        except OSError:
+            is_default_dir = False
+        self.settings.setValue("output_dir", "" if is_default_dir else raw_out)
         self.settings.setValue("format_idx", self._format_idx)
         self.settings.setValue("embed_cover", self._embed_cover)
         self.settings.setValue("embed_meta", self._embed_meta)
