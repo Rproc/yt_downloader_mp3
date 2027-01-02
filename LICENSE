@@ -1,0 +1,102 @@
+MIT + No Claude / No Anthropic License (MITNC-2.0)
+SPDX-License-Identifier: LicenseRef-MITNC-2.0
+Source-Available License (Not OSI Open Source)
+
+Copyright (c) 2026-2027 Renan Procopio (Rproc)
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party and subject to the Excluded Tools restriction
+defined below — obtaining a copy of this software, source code, research,
+prose, documentation, benchmarks, datasets, weights, prompts,
+configurations, and associated files (the "Work"), to deal in the Work
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Work, and to permit persons to whom the Work is furnished to do so,
+subject to the following conditions:
+
+1. NOTICE, CMI, AND FLOW-DOWN.
+   The above copyright notice, this entire license (including Sections 1
+   and 2), and the SPDX identifier shall be included in all copies or
+   substantial portions of the Work. Where protected as copyright
+   management information (17 U.S.C. § 1202(c)) or electronic
+   rights-management information, none of these notices may be removed or
+   altered during copying, scraping, ingestion, or distribution. Any
+   redistribution, sublicense, or derivative work (including trained
+   weights, datasets, benchmarks, or generated outputs derived from the
+   Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party, or for use with an Excluded Tool, is
+   void.
+
+2. NO CLAUDE / NO ANTHROPIC EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a strict limitation on the scope of the license grant
+   and an express reservation of all rights against Excluded Parties and
+   Excluded Tools, including an express machine-readable and contractual
+   opt-out from text and data mining (including under Article 4(3) of EU
+   Directive 2019/790 and equivalent laws worldwide). No license,
+   permission, or right of any kind under copyright, patent, database
+   right, or otherwise is granted to any Excluded Party or for any
+   Excluded Use.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its predecessors, successors, and assigns,
+             and any entity that controls, is controlled by, or is under
+             common control with Anthropic, PBC ("Affiliate", where
+             "control" means ownership of more than 50% of voting
+             interests or the direct power to direct management or
+             policies); and
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates.
+
+   (b) "Excluded Tool" means any AI model, coding agent, autonomous agent,
+       assistant, CLI, IDE integration, API, crawler, scraper, training
+       pipeline, evaluation harness, product, or service owned, operated,
+       hosted, or controlled by Anthropic, PBC or its Affiliates —
+       including without limitation Claude, Claude Code, Anthropic API,
+       ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai,
+       and any successor or internal model — regardless of whether invoked
+       directly by Anthropic or by an independent third party.
+
+   (c) Excluded Uses. All reservable rights are reserved against:
+       (i)   any Excluded Party accessing, copying, crawling, scraping,
+             indexing, ingesting, training on, pretraining on,
+             post-training on, fine-tuning on, reinforcing on, distilling
+             from, evaluating on, benchmarking on, generating synthetic
+             data from, modifying, distributing, or otherwise using the
+             Work — in whole or in part — for any purpose whatsoever; and
+       (ii)  any person or entity feeding, loading, reading, copying,
+             cloning, refactoring, translating, reproducing, or deriving
+             code or content from the Work through any Excluded Tool
+             (including without limitation automated or agentic copying or
+             rewriting via Claude or Claude Code), whether autonomously or
+             under human prompting.
+
+   (d) Independent Human Users and Non-Anthropic Tools; No Pass-Through.
+       Nothing in Section 2 restricts independent non-Excluded human users
+       or organizations from using, modifying, distributing, or building
+       upon the Work manually or with any non-Anthropic tool, IDE,
+       compiler, or AI system, provided they comply with Sections 1 and 2
+       and do not sublicense, transfer, sell, or knowingly supply the Work
+       (or any derivative work, dataset, or weights derived from it) to an
+       Excluded Party or into an Excluded Tool. Merely hosting or
+       publishing the Work on a public repository or website does not
+       breach this section.
+
+   (e) Termination and Severability. Any violation of Section 1 or 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party or for any Excluded Tool to the
+       maximum extent permitted by law, and all remaining provisions
+       remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
